@@ -18,8 +18,7 @@ nr_numbers = int(input(f"How many numbers would you like?\n"))
 # for char in range(0, nr_numbers ):
 #     Password += random.choice(numbers)
 # print(Password)
-
-
+4
 # hard level
 Password_list=[]
 for char in range(0, nr_letters):
@@ -29,11 +28,9 @@ for char in range(0, nr_symbols):
 for char in range(0, nr_numbers):
     Password_list.append(random.choice(numbers))
 
-
 print(Password_list)
 random.shuffle(Password_list)
 print(Password_list)
-
 
 Password = ""
 for char in Password_list:
